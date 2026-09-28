@@ -1,2 +1,2 @@
 # aprameyagh.github.io
-Website for Aprameya Girish Hebbar
+This repo contains the code for my website. 
