@@ -34,7 +34,7 @@ Those who wish to receive e-mails for latest information of the seminar may subs
 
 **Title:** Refined Kato's Inequality
 
-**Abstract:**  |𝛁v(x)|≥|𝛁|v|(x)| when v(x)≠0 is a direct consequence of Cauchy-Schwarz inequality, with equality iff 𝛁v is a multiple of v at x. In many geometric analysis settings, various refinements of Kato's inequality appear, and the knowledge of the best constant is the key element in all these proofs. I'll try to explain why such a refinement is possible, then prove one of these refined Kato's inequality by hand, and show how these imply optimal decay estimates in this setting. 
+**Abstract:**  \|𝛁v(x)\|≥\|𝛁\|v\|(x)\| when v(x)≠0 is a direct consequence of Cauchy-Schwarz inequality, with equality iff 𝛁v is a multiple of v at x. In many geometric analysis settings, various refinements of Kato's inequality appear, and the knowledge of the best constant is the key element in all these proofs. I'll try to explain why such a refinement is possible, then prove one of these refined Kato's inequality by hand, and show how these imply optimal decay estimates in this setting. 
 
 --- 
 
